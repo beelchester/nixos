@@ -1,0 +1,23 @@
+
+[env]
+TERM = "xterm-256color"
+
+[window]
+opacity = 0.95
+blur = true
+padding = {x = 18, y = 16}
+dynamic_padding = true
+decorations = "Buttonless"
+option_as_alt = "Onlyleft"
+
+[font]
+normal.family = "SF Mono"
+bold.family = "SF Mono"
+# size = 13.5
+size = 11
+
+[general]
+import = [
+	"~/.config/alacritty/gruvbox-material-mid-dark.toml"
+]
+
